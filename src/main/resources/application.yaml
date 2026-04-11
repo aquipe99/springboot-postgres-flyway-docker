@@ -3,9 +3,9 @@ spring:
     name: auth
 
   datasource:
-    url: jdbc:postgresql://localhost:5434/dbauth1
-    username: postgres
-    password: password
+    url: jdbc:postgresql://dpg-d7daf5navr4c73dv9cr0-a:5432/dbauth1
+    username: dbauth1_user
+    password: A1z9gIIlJH8LyjmdmamjlpWJIoM0raEg
 
   jpa:
     hibernate:
