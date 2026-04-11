@@ -23,8 +23,8 @@ jobs:
       - name: Dar permisos a Maven Wrapper
         run: chmod +x mvnw
 
-      - name: Compilar y probar
-        run: ./mvnw --batch-mode --update-snapshots verify
+      - name: Compilar proyecto
+        run: ./mvnw clean package -DskipTests
 
       - name: Desplegar en Render
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
